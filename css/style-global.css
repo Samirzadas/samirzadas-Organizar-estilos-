@@ -1,0 +1,89 @@
+/* ========================================= */
+/* style-global.css: Estilos Comuns e Globais */
+/* ========================================= */
+
+/* --- Variáveis CSS Globais (Recomendado) --- */
+:root {
+    --cor-principal: #007bff; /* Azul */
+    --cor-secundaria: #6c757d; /* Cinza */
+    --cor-sucesso: #28a745;
+    --cor-erro: #dc3545;
+    --cor-fundo-claro: #f8f9fa;
+    --cor-texto-escuro: #343a40;
+    --espacamento-base: 1rem;
+    --sombra-padrao: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transicao-padrao: 0.3s ease;
+}
+
+/* --- Estilos do Corpo e Layout Base --- */
+body {
+    background-color: var(--cor-fundo-claro);
+    color: var(--cor-texto-escuro);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex; /* Uso flexbox para centralização e layout */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ocupa a altura total da viewport */
+}
+
+/* --- Estilos de Tipografia Global --- */
+h1 {
+    font-size: 2.5rem;
+    color: var(--cor-principal);
+    margin-bottom: var(--espacamento-base) * 1.5;
+}
+
+p {
+    margin-bottom: var(--espacamento-base);
+}
+
+/* --- Estilos de Componentes Comuns (Exemplo: Botões) --- */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: background-color var(--transicao-padrao), box-shadow var(--transicao-padrao);
+}
+
+.btn-principal {
+    background-color: var(--cor-principal);
+    color: white;
+}
+
+.btn-principal:hover {
+    background-color: #0056b3; /* Cor mais escura no hover */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Estilos de Campos de Formulário Comuns --- */
+.input-group {
+    margin-bottom: var(--espacamento-base);
+    width: 100%;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.input-group input[type="text"],
+.input-group input[type="password"],
+.input-group input[type="email"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 0.3rem;
+    transition: border-color var(--transicao-padrao), box-shadow var(--transicao-padrao);
+}
+
+.input-group input:focus {
+    border-color: var(--cor-principal);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    outline: none;
+}

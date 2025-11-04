@@ -1,0 +1,44 @@
+/* ========================================= */
+/* style-login.css: Estilos Específicos da Tela de Login */
+/* ========================================= */
+
+/* --- Container Principal do Formulário de Login --- */
+.login-container {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 0.5rem;
+    box-shadow: var(--sombra-padrao); /* Usa variável global */
+    width: 100%;
+    max-width: 400px; /* Largura máxima para a caixa de login */
+    text-align: center;
+}
+
+/* --- Título dentro do container de login --- */
+.login-container h2 {
+    font-size: 1.8rem;
+    color: var(--cor-texto-escuro);
+    margin-bottom: 2rem;
+}
+
+/* --- Links adicionais (Esqueceu a senha, etc.) --- */
+.login-links {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.login-links a {
+    color: var(--cor-principal);
+    margin: 0 0.5rem;
+}
+
+.login-links a:hover {
+    text-decoration: underline;
+}
+
+/* --- Estilo para a imagem/ícone (se houver) --- */
+.login-icon {
+    margin-bottom: 1.5rem;
+    /* Exemplo: Um ícone de usuário */
+    font-size: 3rem; 
+    color: var(--cor-secundaria);
+}

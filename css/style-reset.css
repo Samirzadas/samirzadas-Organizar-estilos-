@@ -1,0 +1,52 @@
+/* ========================================= */
+/* style-reset.css: Reset Básico de Navegador */
+/* ========================================= */
+
+*,
+*::before,
+*::after {
+    /* Define o modelo de caixa para incluir padding e borda no tamanho total */
+    box-sizing: border-box;
+}
+
+/* Remove margens e paddings padrão do corpo e HTML */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    line-height: 1.5; /* Altura de linha padrão para melhor leitura */
+    font-family: Arial, sans-serif; /* Fonte de fallback */
+}
+
+/* Redefine a aparência de alguns elementos de texto e lista */
+h1, h2, h3, h4, h5, h6, p, ul, ol, dl {
+    margin-top: 0;
+    margin-bottom: 1em; /* Espaçamento inferior padrão para blocos */
+}
+
+/* Remove marcadores de lista padrão */
+ul, ol {
+    list-style: none;
+    padding: 0;
+}
+
+/* Remove a decoração de texto padrão de links */
+a {
+    text-decoration: none;
+    color: inherit; /* Links herdam a cor do texto pai */
+}
+
+/* Garante que imagens são responsivas e alinhadas */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Remove o espaço extra abaixo de imagens inline */
+}
+
+/* Normaliza botões e campos de formulário */
+button, input, select, textarea {
+    font: inherit; /* Herdam a fonte do body */
+    margin: 0;
+    padding: 0;
+    line-height: normal;
+}
